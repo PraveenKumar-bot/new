@@ -1,25 +1,32 @@
-
 .search-container {
-  margin: 20px 0;
+  margin: 0 auto 3rem;
   display: flex;
   justify-content: center;
+  position: relative;
+  max-width: 600px;
 }
 
 .search-input {
   width: 100%;
-  max-width: 500px;
-  padding: 12px 20px;
-  font-size: 16px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-  transition: border-color 0.2s, box-shadow 0.2s;
-  background-color: #f9f9f9;
+  padding: 1.25rem 1.5rem;
+  font-size: 1.125rem;
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  background-color: white;
+  color: var(--text-main);
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
 }
 
 .search-input:focus {
   outline: none;
-  border-color: #646cff;
-  box-shadow: 0 4px 8px rgba(100, 108, 255, 0.15);
-  background-color: #fff;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1), var(--shadow-lg);
+  transform: translateY(-2px);
 }
+
+/* Optional: Add search icon here if we used SVGs */

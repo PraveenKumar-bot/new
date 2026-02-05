@@ -5,10 +5,12 @@ import PostList from './components/PostList';
 import SearchInput from './components/SearchInput';
 import Loading from './components/Loading';
 import ErrorMessage from './components/ErrorMessage';
+import PostDetail from './components/PostDetail';
 import './App.css';
 
 function App() {
   const [posts, setPosts] = useState([]);
+  const [selectedPost, setSelectedPost] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [searchTerm, setSearchTerm] = useState('');
@@ -37,16 +39,22 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <h1>Blogging App</h1>
-        <p>Explore our latest articles</p>
+        <h1>Insights.</h1>
+        <p>Curated thoughts on technology and design.</p>
       </header>
 
       <main className="app-main">
-        <SearchInput value={searchTerm} onChange={setSearchTerm} />
+        {selectedPost ? (
+          <PostDetail post={selectedPost} onBack={() => setSelectedPost(null)} />
+        ) : (
+          <>
+            <SearchInput value={searchTerm} onChange={setSearchTerm} />
 
-        {loading && <Loading />}
-        {error && <ErrorMessage message={error} />}
-        {!loading && !error && <PostList posts={filteredPosts} />}
+            {loading && <Loading />}
+            {error && <ErrorMessage message={error} />}
+            {!loading && !error && <PostList posts={filteredPosts} onPostClick={setSelectedPost} />}
+          </>
+        )}
       </main>
 
       <footer className="app-footer">
