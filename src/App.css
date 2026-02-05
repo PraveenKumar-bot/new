@@ -6,7 +6,7 @@
 
 /* Hero Section */
 .app-header {
-  background: white;
+  background: var(--bg-card);
   padding: 4rem 1rem 3rem;
   text-align: center;
   border-bottom: 1px solid var(--border-color);
@@ -47,6 +47,6 @@
   color: var(--text-muted);
   font-size: 0.875rem;
   border-top: 1px solid var(--border-color);
-  background: white;
+  background: var(--bg-card);
   margin-top: auto;
 }

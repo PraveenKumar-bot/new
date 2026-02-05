@@ -14,7 +14,7 @@
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
   transition: all 0.3s ease;
-  background-color: white;
+  background-color: var(--bg-card);
   color: var(--text-main);
 }
 

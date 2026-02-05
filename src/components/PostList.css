@@ -5,7 +5,7 @@
 }
 
 .post-card {
-    background: white;
+    background: var(--bg-card);
     border-radius: 1rem;
     padding: 2rem;
     border: 1px solid var(--border-color);
@@ -63,7 +63,7 @@
     grid-column: 1 / -1;
     text-align: center;
     padding: 4rem;
-    background: white;
+    background: var(--bg-card);
     border-radius: 1rem;
     color: var(--text-muted);
     box-shadow: var(--shadow-sm);

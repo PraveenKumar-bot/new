@@ -1,27 +1,28 @@
 :root {
-  /* Brand Colors */
-  --primary-color: #4f46e5;
-  /* Indigo 600 */
-  --primary-hover: #4338ca;
-  /* Indigo 700 */
-  --accent-color: #818cf8;
-  /* Indigo 400 */
+  /* Brand Colors (Brighter Blue) */
+  --primary-color: #3b82f6;
+  /* Blue 500 - Vibrant */
+  --primary-hover: #2563eb;
+  /* Blue 600 */
+  --accent-color: #60a5fa;
+  /* Blue 400 */
 
-  /* Neutral Colors */
-  --bg-body: #f8fafc;
-  /* Slate 50 */
-  --bg-card: #ffffff;
-  --text-main: #1e293b;
+  /* Neutral Colors (Dark Mode) */
+  --bg-body: #0f172a;
+  /* Slate 900 */
+  --bg-card: #1e293b;
   /* Slate 800 */
-  --text-muted: #64748b;
-  /* Slate 500 */
-  --border-color: #e2e8f0;
-  /* Slate 200 */
+  --text-main: #f1f5f9;
+  /* Slate 100 */
+  --text-muted: #94a3b8;
+  /* Slate 400 */
+  --border-color: #334155;
+  /* Slate 700 */
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  /* Shadows (Dark Mode) */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
 
   /* Typography */
   --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
